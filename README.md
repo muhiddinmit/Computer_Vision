@@ -1,2 +1,2 @@
-# Computer_Vision
-this repisotory for our cv
+# Computer Vision
+ this repisotory for our cv
